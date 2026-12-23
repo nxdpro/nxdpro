@@ -32,7 +32,7 @@
   </picture>
 </a></p>
 
-**Your website can be "up" while customers can't buy, sign up or contact you.** [JourneyGuard](https://github.com/nxdpro/journeyguard) walks through checkout and forms like a real customer and tells you, in plain English, Greek or Spanish, what broke and the likely cause. Free, open source (MIT) and runs on your own server.
+**Your website can be "up" while customers can't buy, sign up or contact you.** [JourneyGuard](https://github.com/nxdpro/journeyguard) walks through checkout and forms like a real customer and tells you, in plain English, Greek or Spanish, what broke and the likely cause. It checks WooCommerce shops and contact forms; PrestaShop, OpenCart and Shopify are in beta. Free, open source (MIT) and runs on your own server.
 
 ```bash
 # Check your own shop once: nothing is bought, no message is sent
@@ -82,7 +82,7 @@ Need an e-shop, a custom system built around how your business actually works, o
 | **Σχεδιασμός και branding** | Λογότυπα και εταιρική ταυτότητα, banners, παρουσιάσεις και συσκευασίες |
 | **Υποστήριξη και ασφάλεια** | Συντήρηση και backup, φιλοξενία, domains και εταιρικά email, έλεγχοι ασφαλείας, SSL και firewall |
 
-Το [JourneyGuard](https://github.com/nxdpro/journeyguard/blob/main/README.el.md) είναι το δωρεάν εργαλείο μας ανοιχτού κώδικα: ελέγχει, όπως ένας πραγματικός πελάτης, αν οι πελάτες σας μπορούν να αγοράσουν από το eShop σας και να επικοινωνήσουν μαζί σας, και σας ειδοποιεί στα ελληνικά μόλις κάτι χαλάσει, μαζί με την πιθανή αιτία.
+Το [JourneyGuard](https://github.com/nxdpro/journeyguard/blob/main/README.el.md) είναι το δωρεάν εργαλείο μας ανοιχτού κώδικα: ελέγχει, όπως ένας πραγματικός πελάτης, αν οι πελάτες σας μπορούν να αγοράσουν από το eShop σας και να επικοινωνήσουν μαζί σας, και σας ειδοποιεί στα ελληνικά μόλις κάτι χαλάσει, μαζί με την πιθανή αιτία. Ελέγχει καταστήματα WooCommerce και φόρμες επικοινωνίας, και δοκιμαστικά PrestaShop, OpenCart και Shopify.
 
 **Πώς δουλεύουμε:** συντηρούμε ό,τι φτιάχνουμε, ελέγχουμε το ταμείο και τις φόρμες όπως τα χρησιμοποιούν οι πελάτες σας, και ξεκινάμε από την πρώτη μέρα με HTTPS, backup και ρυθμίσεις σύμφωνες με τον GDPR.
 
